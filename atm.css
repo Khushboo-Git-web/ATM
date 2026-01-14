@@ -1,0 +1,71 @@
+.contain {
+    height: 230px;
+    width: 400px;
+    background-color: black;
+    border-radius: 30px;
+    position: absolute;
+    margin-top: 200px;
+    left: 150px;
+    font-family: Arial Unicode Ms;
+}
+
+.num {
+    color: white;
+    margin: 30px;
+    bottom: 40px;
+    position: absolute;
+    letter-spacing: 3px;
+    font-weight: 400;
+    font-size: larger;
+}
+
+.name {
+    color: white;
+    font-size: medium;
+    position: absolute;
+    bottom: -5px;
+    margin: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 1px;
+}
+
+.card {
+    color: white;
+    position: absolute;
+    margin: 30px;
+    font-size: x-small;
+    bottom: 80px;
+    line-height: 00px;
+    letter-spacing: 1px;
+}
+
+.date {
+    color: white;
+    margin: 50px;
+    padding: 15px;
+    position: absolute;
+    left: 260px;
+    font-size: small;
+    letter-spacing: 1px;
+}
+
+#logo {
+    height: 50px;
+    position: absolute;
+    left: 300px;
+    bottom: 160px;
+}
+
+#chip {
+    width: 70px;
+    height: 60px;
+    bottom: 150px;
+    margin: 20px;
+}
+
+.master {
+    color: white;
+    position: absolute;
+    bottom: 173px;
+    left: 90px;
+}
